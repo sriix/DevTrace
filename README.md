@@ -215,6 +215,17 @@ Code0 was used as a code-review assistant. Its suggestions were reviewed against
 
 [DevTrace – GitHub](https://github.com/sriix/DevTrace)
 
+## Screenshots
+
+### Dashboard
+![Dashboard](Screenshots/pic1.png)
+
+### Repository Explorer
+![Repository Explorer](Screenshots/pic3.png)
+
+### Project Insights
+![Project Insights](Screenshots/pic2.png)
+
 ---
 
 **DevTrace — Explore codebases. Understand projects.**
