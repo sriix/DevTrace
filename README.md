@@ -67,7 +67,7 @@ The React frontend communicates with the Express backend through REST API endpoi
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sriix/DevTrace.git
 cd DevTrace
 ```
 
@@ -150,21 +150,24 @@ The following workflows were manually tested:
 
 ## AI-Assisted Development
 
-Code0 was used as a development assistant during the project.
+GitHub Copilot CLI through Code0 was used as a development assistant during the development and review of DevTrace.
 
-Document the actual tasks where Code0 helped, what suggestions were used, and what was independently tested or modified.
+### Task 1: Backend Code Review
+- Reviewed backend structure, API routes, MongoDB integration, validation, and error handling.
+- Identified duplicated repository-analysis logic and unused issue-related code.
+- Verified the findings and removed the unused issue route.
 
-1. **Task:** [Add the actual task]
-   - Code0 assistance: [What it helped with]
-   - Verification: [What you checked or changed]
+### Task 2: Frontend and Backend Integration Review
+- Reviewed communication between the React frontend and Express backend.
+- Identified potential issues with API configuration, loading states, and file-preview responses.
+- Verified API communication and tested repository analysis and file previews.
 
-2. **Task:** [Add the actual task]
-   - Code0 assistance: [What it helped with]
-   - Verification: [What you checked or changed]
+### Task 3: Testing and Code Quality Review
+- Reviewed testing coverage and code organization.
+- Identified missing automated tests and opportunities to improve maintainability.
+- Manually tested repository analysis, file previews, package insights, and recent repository history.
 
-3. **Task:** [Add the actual task]
-   - Code0 assistance: [What it helped with]
-   - Verification: [What you checked or changed]
+AI suggestions were reviewed and verified before making changes.
 
 ## Future Improvements
 
