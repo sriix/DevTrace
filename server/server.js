@@ -4,7 +4,6 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 require("dotenv").config();
 
-const issueRoutes = require("./routes/issueRoutes");
 const repositoryRoutes = require("./routes/repositoryRoutes");
 
 const app = express();
@@ -12,7 +11,6 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use("/api/issues", issueRoutes);
 app.use("/api/repositories", repositoryRoutes);
 
 app.get("/", (req, res) => {
